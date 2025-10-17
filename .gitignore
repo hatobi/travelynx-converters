@@ -4,6 +4,7 @@
 travelynx_export.json
 export.json
 .DS_Store
+viaduct_import_from_travelynx_json.csv
 
 
 # Everything python related
